@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<style>.t{fill:#e8edf5}.l{fill:#04205a}.d{fill:#2a9d8a}
+@media (prefers-color-scheme:dark){.t{fill:#1c2433}.l{fill:#eef1f5}.d{fill:#7ecdbf}}</style>
+<rect class="t" width="512" height="512" rx="96"/>
+<path class="l" d="M104 165h26v159h114v26H104z"/>
+<path class="l" d="M332 165h26v126a52.0 52.0 0 0 1-104.0 0v-10h26v10a26.0 26.0 0 0 0 52.0 0z"/>
+<circle class="d" cx="405" cy="332" r="14"/></svg>
